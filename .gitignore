@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+out/
+
+# Logs
+*.log
+
+# Local env
+.env
+.env.*
+
+# OS files
+Thumbs.db
+

@@ -1,0 +1,68 @@
+spring:
+  application:
+    name: investment-analyzer
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/investai
+    username: investai
+    password: investai_secret
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate          # Flyway manages schema; Hibernate only validates
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# OpenAI / LangChain4j
+openai:
+  api-key: ${OPENAI_API_KEY}        # set via environment variable
+  chat-model: gpt-4o-mini
+  embedding-model: text-embedding-3-small
+
+# App-specific
+app:
+  knowledge-base:
+    path: classpath:knowledge-base
+
+# Actuator
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+# Swagger UI
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+
+server:
+  port: 8080
+  error:
+    include-message: always
+
+logging:
+  level:
+    com.investai: DEBUG
+    dev.langchain4j: INFO
+    org.springframework.web: INFO

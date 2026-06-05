@@ -1,0 +1,27 @@
+Date,Description,Credit,Debit,Balance
+01/05/2024,Opening Balance,,,45000.00
+03/05/2024,Salary - Employer Inc,8500.00,,53500.00
+05/05/2024,Rent Payment,,2200.00,51300.00
+06/05/2024,Grocery Store,,180.00,51120.00
+07/05/2024,Netflix Subscription,,15.99,51104.01
+08/05/2024,Electric Utility,,95.00,51009.01
+10/05/2024,Uber Ride,,22.50,50986.51
+12/05/2024,Restaurant - Dinner,,68.00,50918.51
+15/05/2024,Phone Bill,,55.00,50863.51
+18/05/2024,Amazon Shopping,,134.99,50728.52
+20/05/2024,Grocery Store,,210.00,50518.52
+22/05/2024,Fuel,,60.00,50458.52
+25/05/2024,Healthcare - Pharmacy,,45.00,50413.52
+28/05/2024,Freelance Payment,1200.00,,51613.52
+30/05/2024,Spotify,,9.99,51603.53
+01/06/2024,Salary - Employer Inc,8500.00,,60103.53
+04/06/2024,Rent Payment,,2200.00,57903.53
+06/06/2024,Grocery Store,,195.00,57708.53
+08/06/2024,Internet Bill,,70.00,57638.53
+10/06/2024,Uber Eats,,35.00,57603.53
+12/06/2024,Movie Tickets,,28.00,57575.53
+15/06/2024,Phone Bill,,55.00,57520.53
+18/06/2024,Amazon Shopping,,89.99,57430.54
+22/06/2024,Fuel,,55.00,57375.54
+25/06/2024,Dental Clinic,,150.00,57225.54
+28/06/2024,Freelance Payment,800.00,,58025.54

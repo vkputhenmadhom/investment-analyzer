@@ -1,0 +1,80 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '4.0.5'
+    id 'io.spring.dependency-management' version '1.1.5'
+}
+
+group = 'com.investai'
+version = '1.0.0'
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+configurations {
+    compileOnly {
+        extendsFrom annotationProcessor
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+ext {
+    langchain4jVersion = '1.15.1'
+    langchain4jIntegrationVersion = '1.15.1-beta25'
+}
+
+dependencies {
+    // Spring Boot core
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+
+    // Database - Postgres + pgvector
+    implementation 'org.postgresql:postgresql:42.7.3'
+    implementation 'org.flywaydb:flyway-core'
+    implementation 'org.flywaydb:flyway-database-postgresql'
+
+    // LangChain4j core
+    implementation "dev.langchain4j:langchain4j:${langchain4jVersion}"
+    implementation "dev.langchain4j:langchain4j-core:${langchain4jVersion}"
+
+    // LangChain4j OpenAI
+    implementation "dev.langchain4j:langchain4j-open-ai:${langchain4jVersion}"
+
+    // LangChain4j pgvector embedding store
+    implementation "dev.langchain4j:langchain4j-pgvector:${langchain4jIntegrationVersion}"
+
+    // LangChain4j Spring Boot starter (AiServices, ChatMemory, etc.)
+    implementation "dev.langchain4j:langchain4j-spring-boot-starter:${langchain4jIntegrationVersion}"
+
+    // CSV parsing
+    implementation('com.opencsv:opencsv:5.9') {
+        exclude group: 'commons-beanutils', module: 'commons-beanutils'
+    }
+    // Override vulnerable transitive dependency pulled by OpenCSV (CVE-2025-48734)
+    implementation 'commons-beanutils:commons-beanutils:1.11.0'
+
+    // JSON
+    implementation 'com.fasterxml.jackson.core:jackson-databind'
+    implementation 'com.fasterxml.jackson.datatype:jackson-datatype-jsr310'
+
+    // OpenAPI / Swagger UI
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.0.3'
+
+    // Lombok
+    compileOnly 'org.projectlombok:lombok'
+    annotationProcessor 'org.projectlombok:lombok'
+
+    // Test
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'com.h2database:h2'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

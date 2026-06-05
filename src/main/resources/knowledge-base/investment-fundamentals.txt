@@ -1,0 +1,87 @@
+INVESTMENT FUNDAMENTALS KNOWLEDGE BASE
+=======================================
+
+## Stocks
+Stocks (equities) represent ownership shares in a company. Investors profit through price appreciation and dividends.
+- Expected annual return (long-term): 8–12% (S&P 500 historical average ~10%)
+- Risk: High — subject to market volatility, company risk, sector risk
+- Time horizon: Best suited for 5+ year horizons
+- Popular instruments: Individual stocks (AAPL, MSFT, GOOGL), index ETFs (VOO, SPY)
+
+## ETFs (Exchange-Traded Funds)
+ETFs are baskets of securities traded on exchanges like stocks.
+- Expected annual return: 7–11% depending on category
+- Risk: Medium to High — diversification reduces individual stock risk
+- Key examples: SPY (S&P 500), QQQ (NASDAQ-100), VTI (Total Market), AGG (Bonds)
+- Expense ratios: Typically 0.03%–0.25%
+
+## Mutual Funds
+Professionally managed investment pools.
+- Expected annual return: 6–10% (actively managed), 7–11% (index)
+- Risk: Medium — depends on fund category
+- Types: Equity funds, debt funds, hybrid funds, sector funds
+- Examples: Vanguard 500 Index (VFIAX), Fidelity Contrafund (FCNTX)
+
+## SIP (Systematic Investment Plan) / Index Funds
+SIPs are recurring investment strategies where fixed amounts are invested at regular intervals.
+- Benefits: Rupee/Dollar Cost Averaging, disciplined investing, reduces market timing risk
+- Expected annual return: 10–14% for equity index SIPs (long-term)
+- Suitable for: All risk profiles with long horizons (5–15 years)
+- Popular index funds: Nifty 50 Index Fund, S&P 500 Index Fund, NASDAQ-100 Index Fund
+
+## Bonds
+Fixed-income instruments that pay regular interest.
+- Expected annual return: 3–6% (government), 5–8% (corporate)
+- Risk: Low to Medium — credit risk, interest rate risk
+- Role in portfolio: Stability, income, diversification
+- Types: Government bonds (Treasury), Corporate bonds, Municipal bonds
+
+## Gold
+Precious metal used as an inflation hedge and safe-haven asset.
+- Expected annual return: 5–8% (long-term historical average)
+- Risk: Medium — price can be volatile short-term
+- Instruments: Gold ETFs (GLD, IAU), Sovereign Gold Bonds, Physical gold
+
+## Real Estate Investment Trusts (REITs)
+Companies that own income-producing real estate.
+- Expected annual return: 7–12%
+- Risk: Medium — interest rate sensitive
+- Examples: VNQ (Vanguard REIT ETF), O (Realty Income), AMT (American Tower)
+
+## Fixed Deposits / Certificates of Deposit
+Low-risk, guaranteed-return instruments.
+- Expected annual return: 3–6% (current environment)
+- Risk: Very Low — FDIC/government insured
+- Best for: Emergency funds, capital preservation
+
+## Portfolio Construction by Risk Profile
+
+### Conservative Portfolio
+- 20% Stocks / 20% ETFs / 10% Mutual Funds / 30% Bonds / 10% Gold / 10% Fixed Deposits
+- Target return: 5–7% annually
+
+### Moderate Portfolio
+- 30% Stocks / 25% ETFs / 15% Mutual Funds/SIPs / 15% Bonds / 10% Gold / 5% REITs
+- Target return: 8–10% annually
+
+### Aggressive Portfolio
+- 40% Stocks / 30% ETFs / 15% Index Fund SIPs / 10% Mutual Funds / 5% REITs
+- Target return: 11–14% annually
+
+## Rule of 72
+Divide 72 by the annual return rate to estimate years to double investment.
+Example: At 9% annual return → 72/9 = 8 years to double.
+
+## Emergency Fund
+Before investing, maintain 3–6 months of expenses as liquid emergency fund.
+Keep this in high-yield savings accounts or short-term FDs.
+
+## Tax Considerations
+- Long-term capital gains (held >1 year) taxed at lower rates
+- Tax-advantaged accounts: 401(k), IRA, Roth IRA (US); PPF, ELSS (India)
+- ELSS mutual funds offer tax deduction under Section 80C in India
+
+## Disclaimer
+Investment decisions should be based on individual financial goals, risk tolerance,
+and time horizon. Past performance does not guarantee future results.
+Always consult a certified financial planner for personalized advice.

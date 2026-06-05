@@ -1,0 +1,41 @@
+version: '3.9'
+
+services:
+  # Postgres with pgvector extension
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: investai-postgres
+    environment:
+      POSTGRES_DB: investai
+      POSTGRES_USER: investai
+      POSTGRES_PASSWORD: investai_secret
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U investai -d investai"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Spring Boot application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: investai-app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/investai
+      SPRING_DATASOURCE_USERNAME: investai
+      SPRING_DATASOURCE_PASSWORD: investai_secret
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
